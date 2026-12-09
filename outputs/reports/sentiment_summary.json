@@ -1,0 +1,64 @@
+{
+  "distribution_pct": {
+    "TextBlob": {
+      "Negative": 29.3,
+      "Neutral": 16.9,
+      "Positive": 53.8
+    },
+    "VADER": {
+      "Negative": 40.0,
+      "Neutral": 5.9,
+      "Positive": 54.1
+    },
+    "AFINN": {
+      "Negative": 36.4,
+      "Neutral": 11.2,
+      "Positive": 52.4
+    },
+    "Rating (proxy)": {
+      "Negative": 50.1,
+      "Neutral": 17.2,
+      "Positive": 32.7
+    }
+  },
+  "spearman_with_rating": {
+    "textblob_polarity": 0.621786546706315,
+    "vader_compound": 0.5708316072539239,
+    "afinn_per_100_words": 0.5526749244382063
+  },
+  "model_comparison": [
+    {
+      "method": "Logistic Regression (TF-IDF)",
+      "accuracy": 0.767,
+      "f1_macro": 0.726,
+      "cohen_kappa": 0.628
+    },
+    {
+      "method": "Naive Bayes (TF-IDF)",
+      "accuracy": 0.763,
+      "f1_macro": 0.685,
+      "cohen_kappa": 0.602
+    },
+    {
+      "method": "TextBlob",
+      "accuracy": 0.598,
+      "f1_macro": 0.524,
+      "cohen_kappa": 0.377
+    },
+    {
+      "method": "AFINN",
+      "accuracy": 0.571,
+      "f1_macro": 0.487,
+      "cohen_kappa": 0.317
+    },
+    {
+      "method": "VADER",
+      "accuracy": 0.59,
+      "f1_macro": 0.479,
+      "cohen_kappa": 0.335
+    }
+  ],
+  "n_train": 2010,
+  "n_test": 503,
+  "low_rating_vader_positive_pct": 31.930103256552822
+}

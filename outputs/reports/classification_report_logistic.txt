@@ -1,0 +1,12 @@
+Logistic Regression (TF-IDF)
+Best params: {'clf__C': 2.0}  (5-fold CV macro-F1 0.713)
+
+              precision    recall  f1-score   support
+
+    Negative      0.852     0.802     0.826       252
+     Neutral      0.460     0.605     0.523        86
+    Positive      0.863     0.800     0.830       165
+
+    accuracy                          0.767       503
+   macro avg      0.725     0.735     0.726       503
+weighted avg      0.789     0.767     0.776       503

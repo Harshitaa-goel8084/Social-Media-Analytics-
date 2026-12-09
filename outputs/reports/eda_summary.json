@@ -1,0 +1,53 @@
+{
+  "input_file": "synthetic_reviews.csv",
+  "data_origin": "synthetic",
+  "input_rows": 2632,
+  "dropped_empty_or_under_5_chars": 60,
+  "dropped_duplicates": 59,
+  "missing_dates": 0,
+  "invalid_ratings_set_missing": 0,
+  "clean_rows": 2513,
+  "date_range": [
+    "2019-01-06",
+    "2026-11-29"
+  ],
+  "entities": {
+    "Marketplace A": 860,
+    "Marketplace B": 586,
+    "Marketplace D": 339,
+    "Marketplace C": 336,
+    "Marketplace E": 245,
+    "Marketplace F": 147
+  },
+  "median_words": 22.0,
+  "rating_sentiment_pct": {
+    "Negative": 50.1,
+    "Positive": 32.7,
+    "Neutral": 17.2
+  },
+  "mean_rating_by_entity": {
+    "Marketplace A": 2.51,
+    "Marketplace B": 2.28,
+    "Marketplace C": 3.31,
+    "Marketplace D": 2.82,
+    "Marketplace E": 3.24,
+    "Marketplace F": 2.9
+  },
+  "top_words": [
+    "order",
+    "product",
+    "experience",
+    "day",
+    "delivery",
+    "sale",
+    "site",
+    "return",
+    "week",
+    "keep",
+    "buy",
+    "item",
+    "service",
+    "first",
+    "refund"
+  ]
+}

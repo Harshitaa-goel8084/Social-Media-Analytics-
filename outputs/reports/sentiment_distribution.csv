@@ -1,0 +1,5 @@
+,count,count,count,count,percent,percent,percent,percent
+,TextBlob,VADER,AFINN,Rating (proxy),TextBlob,VADER,AFINN,Rating (proxy)
+Negative,737,1004,915,1259,29.33,39.95,36.41,50.1
+Neutral,425,149,282,431,16.91,5.93,11.22,17.15
+Positive,1351,1360,1316,823,53.76,54.12,52.37,32.75

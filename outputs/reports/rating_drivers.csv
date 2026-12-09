@@ -1,0 +1,19 @@
+factor,stars_effect,share_of_reviews
+Size & fit -,-0.8316,0.0163
+Delivery -,-0.5591,0.0669
+Product quality -,-0.4969,0.1651
+Returns & refunds -,-0.4314,0.1066
+Customer support -,-0.3737,0.0314
+Authenticity -,-0.3231,0.0223
+Packaging -,-0.313,0.0314
+App & payment -,-0.2297,0.0625
+Price & offers +,0.015,0.1122
+Customer support +,0.1209,0.1345
+Price & offers -,0.1295,0.0696
+Authenticity +,0.2946,0.0995
+Packaging +,0.3585,0.0676
+Delivery +,0.3725,0.0107
+Returns & refunds +,0.6215,0.1062
+Size & fit +,0.6426,0.033
+App & payment +,0.7705,0.0318
+Product quality +,0.864,0.0517

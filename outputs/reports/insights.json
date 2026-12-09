@@ -1,0 +1,264 @@
+{
+  "data_origin": "SYNTHETIC",
+  "n": 2513,
+  "mean_rating": 2.698368483883804,
+  "one_star_share": 0.3350576999602069,
+  "absa": [
+    {
+      "aspect": "Delivery",
+      "mention_rate": 0.337,
+      "net_sentiment": -0.166,
+      "negative_share": 0.198,
+      "avg_rating_when_negative": 2.03,
+      "avg_rating_when_positive": 3.111,
+      "rating_gap": 1.081,
+      "absa_polarity_accuracy": 0.966,
+      "absa_recall_of_true_mentions": 0.897
+    },
+    {
+      "aspect": "Returns & refunds",
+      "mention_rate": 0.31,
+      "net_sentiment": -0.001,
+      "negative_share": 0.344,
+      "avg_rating_when_negative": 2.172,
+      "avg_rating_when_positive": 3.345,
+      "rating_gap": 1.173,
+      "absa_polarity_accuracy": 0.988,
+      "absa_recall_of_true_mentions": 1.0
+    },
+    {
+      "aspect": "Price & offers",
+      "mention_rate": 0.31,
+      "net_sentiment": 0.138,
+      "negative_share": 0.225,
+      "avg_rating_when_negative": 2.503,
+      "avg_rating_when_positive": 2.954,
+      "rating_gap": 0.451,
+      "absa_polarity_accuracy": 0.541,
+      "absa_recall_of_true_mentions": 0.693
+    },
+    {
+      "aspect": "Product quality",
+      "mention_rate": 0.24,
+      "net_sentiment": -0.473,
+      "negative_share": 0.688,
+      "avg_rating_when_negative": 2.212,
+      "avg_rating_when_positive": 3.631,
+      "rating_gap": 1.419,
+      "absa_polarity_accuracy": 0.991,
+      "absa_recall_of_true_mentions": 0.875
+    },
+    {
+      "aspect": "Customer support",
+      "mention_rate": 0.218,
+      "net_sentiment": 0.473,
+      "negative_share": 0.144,
+      "avg_rating_when_negative": 2.329,
+      "avg_rating_when_positive": 2.805,
+      "rating_gap": 0.476,
+      "absa_polarity_accuracy": 0.544,
+      "absa_recall_of_true_mentions": 0.844
+    },
+    {
+      "aspect": "Authenticity",
+      "mention_rate": 0.164,
+      "net_sentiment": 0.47,
+      "negative_share": 0.136,
+      "avg_rating_when_negative": 2.232,
+      "avg_rating_when_positive": 3.036,
+      "rating_gap": 0.804,
+      "absa_polarity_accuracy": 0.644,
+      "absa_recall_of_true_mentions": 1.0
+    },
+    {
+      "aspect": "App & payment",
+      "mention_rate": 0.151,
+      "net_sentiment": -0.203,
+      "negative_share": 0.414,
+      "avg_rating_when_negative": 2.236,
+      "avg_rating_when_positive": 3.462,
+      "rating_gap": 1.227,
+      "absa_polarity_accuracy": 0.995,
+      "absa_recall_of_true_mentions": 1.0
+    },
+    {
+      "aspect": "Packaging",
+      "mention_rate": 0.116,
+      "net_sentiment": 0.313,
+      "negative_share": 0.271,
+      "avg_rating_when_negative": 2.405,
+      "avg_rating_when_positive": 3.106,
+      "rating_gap": 0.701,
+      "absa_polarity_accuracy": 1.0,
+      "absa_recall_of_true_mentions": 1.0
+    },
+    {
+      "aspect": "Size & fit",
+      "mention_rate": 0.085,
+      "net_sentiment": 0.197,
+      "negative_share": 0.192,
+      "avg_rating_when_negative": 1.805,
+      "avg_rating_when_positive": 3.337,
+      "rating_gap": 1.532,
+      "absa_polarity_accuracy": 1.0,
+      "absa_recall_of_true_mentions": 1.0
+    }
+  ],
+  "drivers_r2": 0.10871846910892258,
+  "drivers": [
+    {
+      "factor": "Size & fit -",
+      "stars_effect": -0.832,
+      "share_of_reviews": 0.016
+    },
+    {
+      "factor": "Delivery -",
+      "stars_effect": -0.559,
+      "share_of_reviews": 0.067
+    },
+    {
+      "factor": "Product quality -",
+      "stars_effect": -0.497,
+      "share_of_reviews": 0.165
+    },
+    {
+      "factor": "Returns & refunds -",
+      "stars_effect": -0.431,
+      "share_of_reviews": 0.107
+    },
+    {
+      "factor": "Customer support -",
+      "stars_effect": -0.374,
+      "share_of_reviews": 0.031
+    },
+    {
+      "factor": "Authenticity -",
+      "stars_effect": -0.323,
+      "share_of_reviews": 0.022
+    },
+    {
+      "factor": "Packaging -",
+      "stars_effect": -0.313,
+      "share_of_reviews": 0.031
+    },
+    {
+      "factor": "App & payment -",
+      "stars_effect": -0.23,
+      "share_of_reviews": 0.062
+    },
+    {
+      "factor": "Price & offers +",
+      "stars_effect": 0.015,
+      "share_of_reviews": 0.112
+    },
+    {
+      "factor": "Customer support +",
+      "stars_effect": 0.121,
+      "share_of_reviews": 0.135
+    },
+    {
+      "factor": "Price & offers -",
+      "stars_effect": 0.13,
+      "share_of_reviews": 0.07
+    },
+    {
+      "factor": "Authenticity +",
+      "stars_effect": 0.295,
+      "share_of_reviews": 0.099
+    },
+    {
+      "factor": "Packaging +",
+      "stars_effect": 0.359,
+      "share_of_reviews": 0.068
+    },
+    {
+      "factor": "Delivery +",
+      "stars_effect": 0.372,
+      "share_of_reviews": 0.011
+    },
+    {
+      "factor": "Returns & refunds +",
+      "stars_effect": 0.622,
+      "share_of_reviews": 0.106
+    },
+    {
+      "factor": "Size & fit +",
+      "stars_effect": 0.643,
+      "share_of_reviews": 0.033
+    },
+    {
+      "factor": "App & payment +",
+      "stars_effect": 0.77,
+      "share_of_reviews": 0.032
+    },
+    {
+      "factor": "Product quality +",
+      "stars_effect": 0.864,
+      "share_of_reviews": 0.052
+    }
+  ],
+  "scorecard": [
+    {
+      "company": "Marketplace C",
+      "reviews": 336,
+      "mean_rating": 3.307,
+      "one_star_share": 0.182
+    },
+    {
+      "company": "Marketplace E",
+      "reviews": 245,
+      "mean_rating": 3.241,
+      "one_star_share": 0.229
+    },
+    {
+      "company": "Marketplace F",
+      "reviews": 147,
+      "mean_rating": 2.898,
+      "one_star_share": 0.252
+    },
+    {
+      "company": "Marketplace D",
+      "reviews": 339,
+      "mean_rating": 2.823,
+      "one_star_share": 0.301
+    },
+    {
+      "company": "Marketplace A",
+      "reviews": 860,
+      "mean_rating": 2.506,
+      "one_star_share": 0.372
+    },
+    {
+      "company": "Marketplace B",
+      "reviews": 586,
+      "mean_rating": 2.283,
+      "one_star_share": 0.454
+    }
+  ],
+  "seasonality": {
+    "Other months": {
+      "reviews": 1835.0,
+      "delivery_negative_share": 0.055,
+      "mean_rating": 2.689
+    },
+    "Oct-Nov (festive sales)": {
+      "reviews": 678.0,
+      "delivery_negative_share": 0.099,
+      "mean_rating": 2.723
+    }
+  },
+  "reviewer_behaviour": {
+    "One-time reviewer": {
+      "reviews": 1113,
+      "mean_rating": 2.695,
+      "one_star_share": 0.336,
+      "mean_helpful": 1.042
+    },
+    "Repeat reviewer": {
+      "reviews": 1400,
+      "mean_rating": 2.701,
+      "one_star_share": 0.334,
+      "mean_helpful": 1.106
+    }
+  }
+}
